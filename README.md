@@ -192,7 +192,7 @@ Si el modelo se implementa en producción:
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/TU-USUARIO/churn-prediction-telecom.git
+git clone https://github.com/leonardoglez7/churn-prediction-telecom.git
 cd churn-prediction-telecom
 # Crear entorno virtual (recomendado)
 python -m venv venv
